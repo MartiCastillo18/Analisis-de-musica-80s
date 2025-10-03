@@ -1,0 +1,21 @@
+# Análisis de Clásicos de los 80s con Datos de Spotify
+Este proyecto analiza canciones populares de los años 80 utilizando un dataset de Spotify. 
+Se identifican patrones de popularidad, características musicales y tendencias de artistas, apoyado en SQL, Excel y la visualización en Looker Studio.
+
+Objetivo:
+- Analizar las métricas de canciones de los años 80.
+- Identificar patrones de popularidad y características musicales comunes.
+- Presentar los hallazgos a través de visualizaciones interactivas.
+
+Metodología:
+1. Preparación de los datos en Excel.
+2. Modelado de datos y normalización.
+3. Creación de tablas y carga de datos en MySQL.
+4. Pruebas y consultas SQL para explorar los datos.
+5. Visualización y creación de un Dashboard en Looker Studio.
+6. Interpretación de los hallazgos y storytelling.
+
+Tecnologías:
+- MySQL Workbench
+- Microsoft Excel
+- Looker Studio
